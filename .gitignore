@@ -1,0 +1,1 @@
+*.apk\nbuild/\n.gradle/\n.idea/\nlocal.properties\n*.iml

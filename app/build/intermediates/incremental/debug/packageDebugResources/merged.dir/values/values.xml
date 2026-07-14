@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#F5F5F5</color>
+    <color name="error">#D32F2F</color>
+    <color name="file_item">#E8F5E9</color>
+    <color name="folder_item">#FFF3E0</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_surface">#212121</color>
+    <color name="primary">#1B5E20</color>
+    <color name="primary_variant">#2E7D32</color>
+    <color name="secondary">#66BB6A</color>
+    <color name="surface">#FFFFFF</color>
+    <string name="app_name">VPS File Explorer</string>
+    <string name="connecting">Connecting...</string>
+    <string name="delete">Delete</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="download">Download</string>
+    <string name="empty_dir">This directory is empty</string>
+    <string name="error_auth">Authentication failed</string>
+    <string name="error_connect">Connection failed</string>
+    <string name="error_load">Failed to load files</string>
+    <string name="host">Host</string>
+    <string name="loading">Loading...</string>
+    <string name="login">Connect</string>
+    <string name="new_folder">New Folder</string>
+    <string name="password">Password</string>
+    <string name="port">Port</string>
+    <string name="refresh">Refresh</string>
+    <string name="rename">Rename</string>
+    <string name="upload">Upload</string>
+    <string name="username">Username</string>
+    <style name="Theme.VpsFileExplorer" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@color/on_primary</item>
+        <item name="android:colorBackground">@color/background</item>
+    </style>
+</resources>
