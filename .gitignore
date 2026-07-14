@@ -1,1 +1,11 @@
-*.apk\nbuild/\n.gradle/\n.idea/\nlocal.properties\n*.iml
+*.apk
+build/
+.gradle/
+.idea/
+local.properties
+*.iml
+*.bin
+*.lock
+*.flat
+*.jar
+.DS_Store
